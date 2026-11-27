@@ -1,0 +1,54 @@
+---
+title: Ícones do menu
+description: Um ícone ao lado de cada categoria no menu superior do tema EVO.
+---
+
+import { Callout, Steps } from 'nextra/components'
+
+# Ícones do menu
+
+Mostra um ícone ao lado de cada categoria no menu do topo da loja.
+
+<Callout type="warning">
+  O nome do arquivo decide em que categoria o ícone aparece. Cada ícone tem que ter como nome o **ID da categoria**.
+</Callout>
+
+<Steps>
+
+### Pegue o ID da categoria
+
+No painel da Loja Integrada, abra a categoria para editar. O ID é o número que aparece no endereço da página (a URL), lá em cima no navegador.
+
+![Tela de edição de categoria da Loja Integrada, com o número na URL destacado](/images/loja-integrada/evo/icones-menu-id-categoria.webp)
+
+### Suba os ícones com o ID no nome
+
+Vá em **Configurações** > **Gerenciador de arquivos** e suba os ícones. Cada arquivo tem que ter o ID da categoria como nome. Exemplo: se o ID da categoria é `123456`, o ícone se chama `123456.png`.
+
+![Gerenciador de arquivos com ícones cujo nome é o ID da categoria](/images/loja-integrada/evo/icones-menu-gerenciador.webp)
+
+Ainda não tem os ícones? Você pode baixar em [flaticon.com/br/icones](https://www.flaticon.com/br/icones).
+
+### Ative no painel da Beep
+
+Volte ao painel da Beep e abra **Geral** > **Menu superior**. Na pergunta **Deseja habilitar os ícones do menu superior?**, marque **Sim**.
+
+![Menu superior no painel da Beep, com o exemplo dos ícones no menu](/images/loja-integrada/evo/icones-menu-aba.webp)
+
+![Pergunta Deseja habilitar os ícones do menu superior, com Sim marcado](/images/loja-integrada/evo/icones-menu-ativar.webp)
+
+### Escolha o formato
+
+Em **Selecione o formato do ícone das categorias**, marque o formato dos arquivos que você subiu: **PNG**, **JPG** ou **SVG**.
+
+![Opções PNG, JPG e SVG](/images/loja-integrada/evo/icones-menu-formato.webp)
+
+### Salve
+
+Clique em **Salvar alterações**.
+
+</Steps>
+
+Terminou? [Leve o código para a loja](/loja-integrada/evo/salvar-o-codigo).
+
+{/* TODO: a tela tem uma escolha só de formato. Confirmar se todos os ícones precisam ter o mesmo formato e, se sim, avisar o lojista. */}

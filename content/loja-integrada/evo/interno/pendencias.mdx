@@ -27,9 +27,42 @@ Não migrados: `Seja Bem vindo !! - Be EVO.docx` (só um link) e `manual-e-banne
 - **Caminho na Loja Integrada** (antiga 4): **Personalize sua loja** > **Incluir código HTML**.
 - **Código Plugins já existe** (antiga 5): abrir, apagar todo o conteúdo e colar o novo.
 
-## O manual continua curto
+## Recursos migrados em 27/11/2026
 
-Nem o docx nem a central de ajuda explicam os **recursos do EVO**: quais são, onde aparecem, o que cada campo faz. Por isso o EVO segue como "em construção". Para completar, alguém precisa abrir o painel `app.beeptheme.com.br` com o token e descrever os recursos. A pasta Painel do Drive tem prints (`Funcionalidades/grupo01.png` a `grupo13.png`, `painel do tema/`, `Telas/`).
+O texto e os prints de três artigos da central de ajuda antiga viraram as páginas Cores, Banners (4 páginas) e Funcionalidades (19 páginas):
+
+| Artigo antigo | Virou |
+| --- | --- |
+| [Linha Evo - Cores](https://help.beeptheme.com.br/artigo/linha-evo-cores) | `cores.mdx` |
+| [Linha Evo - Banners](https://help.beeptheme.com.br/artigo/linha-evo-banners) | `banners/` (full e mini, celular, vitrine, tamanhos) e, em `funcionalidades/`, tarja topo, tarja informativa e ícones do menu |
+| [Linha Evo - Complementares](https://help.beeptheme.com.br/artigo/linha-evo-complementares) | o resto de `funcionalidades/` |
+
+O GIF do artigo de gerenciador (envio, cópia do link e colagem no painel da Beep) também entrou, comprimido para webp animado.
+
+### O que foi corrigido a partir dos prints
+
+O texto antigo e o print discordavam. Valeu o print:
+
+- **Vídeo na home:** o texto manda abrir Páginas > Produto; o print mostra Páginas > **Home** (Configurações do Youtube).
+- **Tabela de medidas:** o texto manda abrir Páginas > Home; o print mostra Páginas > **Produto**.
+- **Menu superior, Mega promoções e Resgatar cupom** ficam dentro de **Geral** (o texto fala só "aba Menu Superior").
+- **WhatsApp na vitrine** fica em Complementares > **Vitrine (Lista de produtos)**.
+- O artigo de banners usava o mesmo print para Banner mobile e Tarja topo: o print é da Tarja topo e só ficou lá. Os prints de Vídeo no produto e Lista de desejos eram cópia do print da tabela de medidas e foram descartados.
+
+### Para confirmar (recursos)
+
+| # | Página | Pendência |
+| --- | --- | --- |
+| 6 | Banners | Larguras máximas de 1140px e 300px do manual antigo não batem com 1920 x 450. Ficaram de fora. |
+| 7 | Banner vitrine | O antigo diz que os dois últimos ficam "acima da newsletter" e, em outro trecho, "na última vitrine". |
+| 8 | Ícones do menu | A tela tem uma escolha só de formato (PNG, JPG, SVG). Todos os ícones precisam ter o mesmo formato? |
+| 9 | Mega promoções | Os nomes dos campos da janela vêm do gabarito, não de print dos campos. Conferir no painel. |
+| 10 | Resgatar cupom | O cupom precisa ser criado antes na Loja Integrada? O antigo não diz. |
+| 11 | Quem somos | O antigo fala em "pequeno texto que será exibido", mas o print só tem Texto e Link do botão. |
+| 12 | Funcionalidades | Os prints mostram itens sem explicação no manual antigo: **Social** e **Logotipo** (Geral), **Link de rastreio** e **Configurações das Flags** (Complementares). O GIF do gerenciador mostra ainda **Marcas** e **Banners** dentro de Complementares, e Depoimentos com Banners Mobile no mesmo lugar: pode ser outra versão do painel. Alguém precisa abrir o painel e descrever. |
+| 13 | Status | Com cores, banners e funcionalidades, o EVO pode sair de "em construção" no `theme.config.js`? Não foi trocado. |
+
+A pasta Painel do Drive tem prints que podem ajudar no item 12 (`Funcionalidades/grupo01.png` a `grupo13.png`, `painel do tema/`, `Telas/`).
 
 ## Para confirmar
 
@@ -39,9 +72,10 @@ Nem o docx nem a central de ajuda explicam os **recursos do EVO**: quais são, o
 | 2 | Levar o código para a loja | A central de ajuda fala em clicar em "Código Avançado" no Incluir código HTML. Isso ainda existe na Loja Integrada? Não foi publicado. |
 | 3 | Tema Black Friday | O código aponta para um arquivo hospedado numa loja (`cdn.awsli.com.br/2505/2505623/...`). Essa loja ainda existe e o arquivo continua no ar? O tema Black Friday ainda é oferecido? |
 | 4 | Contato | Os manuais usam **atendimento@beepdigital.com.br**; a central de ajuda antiga usa **suporte@beepdigital.com.br**. Nada foi trocado. Qual vale? O WhatsApp (11) 99317-6208 é o mesmo nos dois. |
-| 5 | Imagens no gerenciador | O print do artigo é uma tela genérica do painel da Loja Integrada, não do gerenciador. Não foi publicado: tirar um print certo. |
+| 5 | Imagens no gerenciador | O print do artigo é uma tela genérica do painel da Loja Integrada, não do gerenciador. Não foi publicado: tirar um print certo. Em 27/11/2026 entrou o GIF do mesmo artigo, que mostra o fluxo inteiro; o primeiro quadro ainda é a tela genérica. |
 
 ## Imagens
 
 - Publicadas em `public/images/loja-integrada/evo/`: token (`painel-token.webp`, agora com o token visível, vindo da central de ajuda), ativar recurso, códigos gerados, campos do código Plugins (da central de ajuda) e campos do Black Friday.
 - Descartadas: a capa com o logo antigo da Beep, o print antigo dos campos (`plugins painel`, Rodapé) e o print genérico do painel da Loja Integrada.
+- 27/11/2026: 65 prints dos artigos Cores, Banners e Complementares, baixados da central antiga e convertidos para webp (Pillow, qualidade 88, até 1600px). Nome diz o que mostram (`cores-*`, `banners-*`, `tarja-*`, `icones-menu-*`, um prefixo por funcionalidade). O GIF do gerenciador virou `imagens-gerenciador-publicar.webp` (animado, 900px, 560 KB). Descartados: os prints só do seletor de cor de cada campo do cabeçalho (ficou um de exemplo), os passos repetidos da cor secundária e os prints duplicados citados acima.

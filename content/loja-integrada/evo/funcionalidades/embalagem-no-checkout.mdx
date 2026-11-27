@@ -1,0 +1,49 @@
+---
+title: Embalagem no checkout
+description: Oferecer embalagem para presente no checkout do tema EVO.
+---
+
+import { Callout, Steps } from 'nextra/components'
+
+# Embalagem no checkout
+
+Oferece uma embalagem para presente no checkout, com um botão para o cliente adicionar.
+
+<Callout type="warning">
+  Antes, cadastre a embalagem para presente como um **produto** na Loja Integrada.
+</Callout>
+
+<Steps>
+
+### Pegue o ID do produto
+
+No painel da Loja Integrada, abra o produto da embalagem para editar. O ID é o número que aparece no endereço da página (a URL), lá em cima no navegador. Copie esse número.
+
+![Endereço da página de edição do produto, com o número do ID destacado](/images/loja-integrada/evo/embalagem-id-na-url.webp)
+
+### Abra Embalagem no Checkout
+
+No painel da Beep, abra **Complementares** > **Embalagem no Checkout**.
+
+![Menu Complementares aberto, com Embalagem no Checkout](/images/loja-integrada/evo/embalagem-aba.webp)
+
+### Preencha os campos
+
+Marque **ativado** e preencha:
+
+| Campo | O que colocar |
+| --- | --- |
+| Título da embalagem | A chamada que aparece no checkout |
+| ID do produto da embalagem | O número que você copiou |
+| Texto do botão da embalagem | O texto do botão (ex.: "Adicionar") |
+| Cor do botão da embalagem | Opcional: a cor do botão |
+
+![Campos Título, ID do produto, Cor do botão e Texto do botão da embalagem](/images/loja-integrada/evo/embalagem-campos.webp)
+
+### Salve
+
+Clique em **Salvar alterações**.
+
+</Steps>
+
+Terminou? [Leve o código para a loja](/loja-integrada/evo/salvar-o-codigo).
